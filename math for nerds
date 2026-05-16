@@ -1,0 +1,31 @@
+import React from 'react';
+import Navbar from '../components/home/Navbar';
+import HeroSection from '../components/home/HeroSection';
+import AboutSection from '../components/home/AboutSection';
+import BooksSection from '../components/home/BooksSection';
+import TestimonialsSection from '../components/home/TestimonialsSection';
+import SpeakingSection from '../components/home/SpeakingSection';
+import NewsletterSection from '../components/home/NewsletterSection';
+import Footer from '../components/home/Footer';
+
+const AUTHOR_IMAGE = 'https://media.base44.com/images/public/69c1d0d4144ffd3050a73d20/e842c9ac1_ImageMar18202610_36_35AM.png';
+const BOOK_IMAGES = [
+  'https://media.base44.com/images/public/69c1d0d4144ffd3050a73d20/10448c4b5_generated_1a583c5b.png',
+  'https://media.base44.com/images/public/69c1d0d4144ffd3050a73d20/33c18c754_generated_363024b3.png',
+  'https://media.base44.com/images/public/69c1d0d4144ffd3050a73d20/293d0ee84_generated_3c8fb2b2.png',
+];
+
+export default function Home() {
+  return (
+    <div className="min-h-screen bg-background font-body">
+      <Navbar />
+      <HeroSection authorImage={AUTHOR_IMAGE} />
+      <AboutSection />
+      <BooksSection />
+      <TestimonialsSection />
+      <SpeakingSection />
+      <NewsletterSection />
+      <Footer />
+    </div>
+  );
+}
